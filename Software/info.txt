@@ -1,0 +1,4 @@
+This is the unified software for all esp32 based modules, including:
+Rabbit_GPS_v3   - GPS tracker
+Rabbit_One      - GPS tracker + Deployment flight computer
+Rabbit_Zero     - Dual deploy flight computer
